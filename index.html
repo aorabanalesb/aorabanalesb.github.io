@@ -140,7 +140,8 @@
     }
 
     .avatar-wrap {
-      display: flex; justify-content: center; margin-bottom: 1.25rem;
+      display: flex; flex-direction: column; align-items: center; gap: 0.65rem;
+      margin-bottom: 1.25rem;
     }
 
     .hero-avatar {
@@ -151,6 +152,12 @@
       box-shadow: 0 0 36px rgba(245, 196, 81, 0.28);
       background: var(--bg-0);
       display: block;
+    }
+
+    .avatar-caption {
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.03em;
     }
 
     .kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; text-align: left; }
@@ -236,8 +243,9 @@
       border: 1px solid rgba(245, 196, 81, 0.35);
       border-radius: 22px; padding: 2rem;
     }
-    .music-spotlight h3 { font-size: 1.4rem; margin-bottom: 0.55rem; }
-    .music-spotlight p { color: #cbd5e1; max-width: 860px; }
+    .music-spotlight h3 { font-size: 1.4rem; margin-bottom: 0.65rem; }
+    .music-spotlight p { color: #cbd5e1; max-width: 880px; margin-bottom: 0.8rem; }
+    .music-spotlight p:last-child { margin-bottom: 0; }
 
     /* Contact */
     .contact-box {
@@ -278,7 +286,7 @@
   <header>
     <div class="nav">
       <a href="#" class="logo">
-        <img src="logo-lobo.png" alt="Logo AORB" class="logo-img" />
+        <img src="logo-lobo.png" alt="Emblema AORB" class="logo-img" />
         <span>Angel Orlando Rabanales Barba</span>
       </a>
       <nav>
@@ -306,6 +314,7 @@
     <aside class="hero-panel">
       <div class="avatar-wrap">
         <img src="logo-lobo.png" alt="Angel Orlando Rabanales Barba" class="hero-avatar" />
+        <span class="avatar-caption">Identidad visual AORB • Lobo &amp; Perfil</span>
       </div>
       <div class="kpi-grid">
         <div class="kpi">
@@ -367,8 +376,9 @@
         <div class="item">
           <div class="when">15 Años SEV • Base</div>
           <div>
-            <h3>Administrativo — Zona 075, Sector 30</h3>
-            <p>Puerto de Veracruz. Quince años de antigüedad administrativa antes de presentar examen de oposición y obtener plaza docente.</p>
+            <h3>Supervisión Escolar No. 75 — Sector 30</h3>
+            <p>Puerto de Veracruz. Quince años de antigüedad administrativa ante la SEV antes de presentar examen de oposición y obtener plaza docente.</p>
+            <span class="cct">CCT 30FIZ075E</span>
           </div>
         </div>
 
@@ -430,9 +440,12 @@
     <section id="musica">
       <div class="music-spotlight">
         <span class="badge gold">Trayectoria Musical</span>
-        <h3>De los 12 años a los escenarios y el estudio</h3>
+        <h3>Vocación musical forjada en carretera y estudio</h3>
         <p>
-          Aprendió a tocar varios instrumentos musicales desde los 12 años, viajando y presentándose con agrupaciones versátiles y de música propia. Grabó un cassette con el grupo <strong>Korimbo</strong> (antes <strong>La Guerrilla</strong>) con <strong>EMI Music</strong>.
+          A los 12 años dio sus primeros pasos en la música dominando distintos instrumentos, una inquietud que pronto lo llevó a girar con agrupaciones versátiles y proyectos de autoría propia, construyendo oficio escénico y disciplina colectiva.
+        </p>
+        <p>
+          Entre los hitos de esa etapa destaca haber grabado un cassette con <strong>Korimbo</strong> (antes <strong>La Guerrilla</strong>) bajo el respaldo de <strong>EMI Music</strong>, conectando su sensibilidad artística con la misma constancia que hoy imprime a la docencia y la gestión educativa.
         </p>
       </div>
     </section>
