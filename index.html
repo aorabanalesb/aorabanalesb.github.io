@@ -237,7 +237,7 @@
 
     .kpi strong {
       display: block;
-      font-size: 1.38rem;
+      font-size: 1.25rem;
       font-weight: 900;
       font-variant-numeric: tabular-nums;
       background: linear-gradient(180deg, #fef08a, var(--gold));
@@ -251,6 +251,12 @@
       font-size: 0.8rem;
       line-height: 1.35;
       color: #cbd5e1;
+    }
+
+    .kpi.kpi-wide {
+      grid-column: 1 / -1;
+      border-color: rgba(245, 196, 81, 0.38);
+      background: linear-gradient(90deg, rgba(245, 196, 81, 0.12), rgba(255, 255, 255, 0.03));
     }
 
     /* Sections */
@@ -313,13 +319,23 @@
     .item h3 { font-size: 1.05rem; margin-bottom: 0.25rem; }
     .item p { color: var(--muted); font-size: 0.91rem; }
 
+    .cct-group {
+      display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.55rem;
+    }
+
     .cct {
-      display: inline-block; margin-top: 0.55rem;
+      display: inline-block;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 0.8rem; color: var(--emerald);
       background: rgba(52, 211, 153, 0.1);
       border: 1px solid rgba(52, 211, 153, 0.28);
       padding: 0.18rem 0.58rem; border-radius: 7px;
+    }
+
+    .cct.zone {
+      color: #fde68a;
+      background: rgba(245, 196, 81, 0.11);
+      border-color: rgba(245, 196, 81, 0.32);
     }
 
     /* Music spotlight */
@@ -419,20 +435,32 @@
       </div>
       <div class="kpi-grid">
         <div class="kpi">
-          <strong>15a / 8a</strong>
-          <span>Admvo. / Docente SEV</span>
+          <strong>15 Años</strong>
+          <span>Administrativo ante la SEV</span>
         </div>
         <div class="kpi">
-          <strong>6 CCT</strong>
-          <span>Escuelas primarias en trayecto</span>
+          <strong>8 Años</strong>
+          <span>Docente ante la SEV</span>
         </div>
         <div class="kpi">
-          <strong>2 Lic.</strong>
+          <strong>12 Años</strong>
+          <span>Inicio en la música</span>
+        </div>
+        <div class="kpi">
+          <strong>2 Licenciaturas</strong>
           <span>Educación y Contaduría</span>
         </div>
         <div class="kpi">
-          <strong>12 años</strong>
-          <span>Inicio en la música</span>
+          <strong>1 Maestría</strong>
+          <span>Maestría en Educación</span>
+        </div>
+        <div class="kpi">
+          <strong>1 Especialidad</strong>
+          <span>Habilidades Docentes</span>
+        </div>
+        <div class="kpi kpi-wide">
+          <strong>1 Doctorado (En curso)</strong>
+          <span>Actualmente cursando Doctorado en Educación • Finalización para Septiembre del 2027</span>
         </div>
       </div>
     </aside>
@@ -448,19 +476,19 @@
       </div>
       <div class="cards-3">
         <article class="card">
-          <span class="badge gold">En curso</span>
+          <span class="badge gold">En curso • Sept. 2027</span>
           <h3>Doctorado en Educación</h3>
-          <p>Investigación aplicada, gestión institucional y mejora de la práctica pedagógica.</p>
+          <p>Actualmente cursando Doctorado en Educación con finalización estimada para Septiembre del 2027.</p>
         </article>
         <article class="card">
           <span class="badge">Posgrado</span>
           <h3>Maestría en Educación</h3>
-          <p>Especialidad en Habilidades Docentes, didáctica y evaluación educativa.</p>
+          <p>1 Maestría en Educación y 1 Especialidad en Habilidades Docentes, didáctica y evaluación educativa.</p>
         </article>
         <article class="card">
           <span class="badge">Licenciaturas</span>
           <h3>Educación y Contaduría Pública</h3>
-          <p>Lic. en Educación y Lic. en Contaduría Pública para una visión integral.</p>
+          <p>2 Licenciaturas: Lic. en Educación y Lic. en Contaduría Pública para una visión integral.</p>
         </article>
       </div>
     </section>
@@ -479,7 +507,9 @@
           <div>
             <h3>Supervisión Escolar No. 75 — Sector 30</h3>
             <p>Puerto de Veracruz. Quince años de antigüedad administrativa ante la SEV antes de presentar examen de oposición y obtener plaza docente.</p>
-            <span class="cct">CCT 30FIZ075E</span>
+            <div class="cct-group">
+              <span class="cct zone">Supervisión 30FIZ075E</span>
+            </div>
           </div>
         </div>
 
@@ -488,7 +518,10 @@
           <div>
             <h3>Escuela Primaria Josefa Ortiz de Domínguez</h3>
             <p>Inicio formal en la docencia de educación primaria (8 años de antigüedad docente acumulada en el trayecto SEV).</p>
-            <span class="cct">CCT 30DPR5317W</span>
+            <div class="cct-group">
+              <span class="cct">CCT 30DPR5317W</span>
+              <span class="cct zone">Supervisión 30FIZ075E</span>
+            </div>
           </div>
         </div>
 
@@ -497,7 +530,10 @@
           <div>
             <h3>Escuela Primaria Lilia Clara Gómez Montalbán</h3>
             <p>Consolidación de práctica docente y trabajo colegiado.</p>
-            <span class="cct">CCT 30DPR5544R</span>
+            <div class="cct-group">
+              <span class="cct">CCT 30DPR5544R</span>
+              <span class="cct zone">Supervisión 30FIZ075E</span>
+            </div>
           </div>
         </div>
 
@@ -506,7 +542,10 @@
           <div>
             <h3>Escuela Primaria Úrsulo Galván</h3>
             <p>Acompañamiento escolar y gestión de grupo.</p>
-            <span class="cct">CCT 30DPR3151R</span>
+            <div class="cct-group">
+              <span class="cct">CCT 30DPR3151R</span>
+              <span class="cct zone">Supervisión 30FIZ075E</span>
+            </div>
           </div>
         </div>
 
@@ -515,7 +554,10 @@
           <div>
             <h3>Esc. Prim. Miguel Hidalgo y Costilla</h3>
             <p>Comunidad Fernando López Arias, municipio de Minatitlán, Ver.</p>
-            <span class="cct">CCT 30DPR2121Q</span>
+            <div class="cct-group">
+              <span class="cct">CCT 30DPR2121Q</span>
+              <span class="cct zone">Supervisión 30FIZ0265W</span>
+            </div>
           </div>
         </div>
 
@@ -524,7 +566,10 @@
           <div>
             <h3>Esc. Prim. Federal Juan de la Luz Enríquez</h3>
             <p>Comunidad del Alto Uxpanapa, municipio de Las Choapas, Veracruz.</p>
-            <span class="cct">CCT 30DPR3423S</span>
+            <div class="cct-group">
+              <span class="cct">CCT 30DPR3423S</span>
+              <span class="cct zone">Supervisión 30FIZ0196Q</span>
+            </div>
           </div>
         </div>
 
@@ -533,7 +578,10 @@
           <div>
             <h3>Esc. Prim. Fed. Gral. Emiliano Zapata</h3>
             <p>Municipio de Agua Dulce, Veracruz • <strong>Zona Escolar No. 120</strong> • <strong>Sector 21</strong>.</p>
-            <span class="cct">CCT 30DPR1683R • Zona Escolar No. 120, Sector 21</span>
+            <div class="cct-group">
+              <span class="cct">CCT 30DPR1683R</span>
+              <span class="cct zone">Supervisión 30FIZ0120A • Zona Escolar No. 120, Sector 21</span>
+            </div>
           </div>
         </div>
       </div>
