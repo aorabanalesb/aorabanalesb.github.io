@@ -206,13 +206,6 @@
       letter-spacing: 0.02em;
     }
 
-    .avatar-caption {
-      font-size: 0.78rem;
-      color: #cbd5e1;
-      letter-spacing: 0.02em;
-      max-width: 260px;
-    }
-
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -275,7 +268,7 @@
     .section-top h2 { font-size: 1.7rem; font-weight: 800; letter-spacing: -0.02em; }
     .section-top p { color: var(--muted); font-size: 0.92rem; }
 
-    .cards-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.1rem; }
+    .cards-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
 
     .card {
       background: linear-gradient(180deg, var(--glass), rgba(255, 255, 255, 0.015));
@@ -383,6 +376,7 @@
 
     @media (max-width: 900px) {
       .hero { grid-template-columns: 1fr; padding-top: 3.4rem; }
+      .cards-2 { grid-template-columns: 1fr; }
     }
     @media (max-width: 680px) {
       .item { grid-template-columns: 1fr; }
@@ -431,7 +425,6 @@
           <img src="logo-lobo.png" alt="Angel Orlando Rabanales Barba" class="hero-avatar" />
         </div>
         <div class="avatar-title">Mtro. Angel Orlando Rabanales Barba</div>
-        <span class="avatar-caption">Identidad visual AORB • Lobo &amp; Perfil</span>
       </div>
       <div class="kpi-grid">
         <div class="kpi">
@@ -471,10 +464,10 @@
       <div class="section-top">
         <div>
           <h2>Formación Académica</h2>
-          <p>Doble licenciatura, posgrado y estudios doctorales vigentes</p>
+          <p>Doble licenciatura, especialidad, maestría y estudios doctorales vigentes</p>
         </div>
       </div>
-      <div class="cards-3">
+      <div class="cards-2">
         <article class="card">
           <span class="badge gold">En curso • Sept. 2027</span>
           <h3>Doctorado en Educación</h3>
@@ -483,12 +476,17 @@
         <article class="card">
           <span class="badge">Posgrado</span>
           <h3>Maestría en Educación</h3>
-          <p>1 Maestría en Educación y 1 Especialidad en Habilidades Docentes, didáctica y evaluación educativa.</p>
+          <p>Formación de posgrado orientada a la planeación, evaluación y gestión pedagógica.</p>
+        </article>
+        <article class="card">
+          <span class="badge">Especialidad</span>
+          <h3>Especialidad en Habilidades Docentes</h3>
+          <p>Fortalecimiento de competencias didácticas, conducción de grupo y mediación en el aula.</p>
         </article>
         <article class="card">
           <span class="badge">Licenciaturas</span>
-          <h3>Educación y Contaduría Pública</h3>
-          <p>2 Licenciaturas: Lic. en Educación y Lic. en Contaduría Pública para una visión integral.</p>
+          <h3>Lic. en Educación y Lic. en Contaduría Pública</h3>
+          <p>2 licenciaturas que integran la pedagogía con el control administrativo y financiero.</p>
         </article>
       </div>
     </section>
